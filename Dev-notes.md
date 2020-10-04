@@ -1,0 +1,1 @@
+- Considering the simplicity of the back end API (fetches all records without back end sort and filtering), I'll opt-out using any data fetching library. If the back end API scales adding sorting, filtering and/or pagination, I'd consider using React Query  for handling the data layer in the application.
